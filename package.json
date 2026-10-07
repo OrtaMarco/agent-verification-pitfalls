@@ -1,0 +1,33 @@
+{
+  "name": "agent-verification-pitfalls",
+  "version": "0.1.0",
+  "description": "A catalog of the ways an AI agent (or its supervisor) fools itself when verifying work, with runnable examples that show the failure and the countermeasure.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Marco Orta",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OrtaMarco/agent-verification-pitfalls.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OrtaMarco/agent-verification-pitfalls/issues"
+  },
+  "homepage": "https://github.com/OrtaMarco/agent-verification-pitfalls#readme",
+  "keywords": [
+    "ai-agents",
+    "verification",
+    "testing",
+    "llm",
+    "claude-code",
+    "agents-md",
+    "code-review",
+    "pitfalls"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"examples/**/*.test.mjs\""
+  }
+}
