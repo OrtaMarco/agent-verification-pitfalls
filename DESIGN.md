@@ -35,7 +35,7 @@ sus verificadores, CI o informes. Lee un patrón en 2 minutos, copia un checklis
 ## API / CLI
 
 Sin API. `npm test` ejecuta todas las pruebas; cada ejemplo se puede correr solo:
-`node --test examples/01-report-vs-state/`.
+`node --test "examples/01-report-vs-state/*.test.mjs"`.
 
 ## Competidores / trabajo previo
 
